@@ -38,8 +38,8 @@
 ## Статистика GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=RandallTem&show_icons=true&theme=tokyonight&hide_border=true" alt="Статистика GitHub RandallTem" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RandallTem&layout=compact&theme=tokyonight&hide_border=true" alt="Основные языки RandallTem" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=RandallTem&theme=tokyonight&hide_border=true" alt="Статистика GitHub RandallTem" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RandallTem&theme=tokyonight" alt="Основные языки RandallTem" height="165" />
 </p>
 
 ## Контакты и площадки
