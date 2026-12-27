@@ -38,7 +38,7 @@
 ## Статистика GitHub
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=RandallTem&theme=tokyonight&hide_border=true" alt="Статистика GitHub RandallTem" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RandallTem&theme=tokyonight" alt="Статистика GitHub RandallTem" height="165" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RandallTem&theme=tokyonight" alt="Основные языки RandallTem" height="165" />
 </p>
 
